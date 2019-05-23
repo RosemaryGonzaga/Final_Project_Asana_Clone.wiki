@@ -12,14 +12,15 @@ Asauna(?), an Asana clone, is a work management platform that allows teams to or
 ### 3. Projects (05/31/2019, 2 days)
   + Logged in users can create projects
   + Users can view a list of projects
-  + Logged in users can edit existing projects
+  + Logged in users can edit and delete existing projects
 
 ### 4. Tasks (06/02/2019, 2 days)
   + Logged in users can add tasks to projects and edit them
   + Logged in users can mark tasks as complete
+  + Logged in users can delete tasks
 
 ### 5. Teams (06/04/2019, 1 day)
-  + Users can access (view and edit) all tasks and projects belonging to their teams
+  + Users can access (view, edit, and delete) all tasks and projects belonging to their teams
   + Users can invite other users to join a team to which they belong
 
 ### 6. Profile for each user (06/05/2019, 1 day)
