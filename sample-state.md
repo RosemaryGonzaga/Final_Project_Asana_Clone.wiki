@@ -96,7 +96,7 @@
     loading: true/false
   },
   errors: {
-    login: ["The username or password is not correct. Did you forget your password?"],
+    session: "The username or password is not correct. Did you forget your password?", // does errors.session shape need to be an array?
   },
   session: { currentUserId: 19 }
 }
