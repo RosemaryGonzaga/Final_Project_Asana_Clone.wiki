@@ -93,7 +93,9 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false, // haven't used this yet
+    modal: "login"/"signup",
+    navHeader: "project email"/"Home"/...,
   },
   errors: {
     session: "The username or password is not correct. Did you forget your password?", // does errors.session shape need to be an array?
