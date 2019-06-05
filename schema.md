@@ -20,9 +20,12 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
+| `description`        | text      |                                |
 | `layout`             | string    | not null                       |
 | `privacy`            | string    | not null                       |
-| `creator_id`         | integer   | not null, indexed, foreign key |
+| `due_on`             | datetime  |                                |
+| `completed`          | boolean   |                                |
+| `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -38,7 +41,7 @@
 | `assignee_id`     | integer   |           indexed, foreign key |
 | `name`            | string    | not null                       |
 | `layout`          | string    | not null                       |
-| `due_date`        | datetime  |                                |
+| `due_on`          | datetime  |                                |
 | `completed`       | boolean   |                                |
 | `completed_at`    | datetime  |                                |  
 | `description`     | text      |                                |             
@@ -57,7 +60,7 @@
 | `section_id`      | integer   |           indexed, foreign key |
 | `assignee_id`     | integer   |           indexed, foreign key |
 | `name`            | string    | not null                       |
-| `due_date`        | datetime  |                                |
+| `due_on`          | datetime  |                                |
 | `completed`       | boolean   |                                |
 | `completed_at`    | datetime  |                                |  
 | `description`     | text      |                                |             
