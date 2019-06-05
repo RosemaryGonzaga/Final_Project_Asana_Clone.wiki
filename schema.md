@@ -56,14 +56,14 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `description`     | text      |                                |
 | `project_id`      | integer   |           indexed, foreign key |
 | `section_id`      | integer   |           indexed, foreign key |
-| `assignee_id`     | integer   |           indexed, foreign key |
-| `name`            | string    | not null                       |
+| `assignee_id`     | integer   |           indexed, foreign key | 
 | `due_on`          | datetime  |                                |
 | `completed`       | boolean   |                                |
-| `completed_at`    | datetime  |                                |  
-| `description`     | text      |                                |             
+| `completed_at`    | datetime  |                                |        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
