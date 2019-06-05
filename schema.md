@@ -37,6 +37,7 @@
 | `project_id`      | integer   |           indexed, foreign key |
 | `assignee_id`     | integer   |           indexed, foreign key |
 | `name`            | string    | not null                       |
+| `layout           | string    | not null                       |
 | `due_date`        | datetime  |                                |
 | `completed`       | boolean   |                                |
 | `completed_at`    | datetime  |                                |  
