@@ -37,7 +37,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `project_id`      | integer   |           indexed, foreign key |
+| `project_id`      | integer   | not null, indexed, foreign key |
 | `assignee_id`     | integer   |           indexed, foreign key |
 | `name`            | string    | not null                       |
 | `layout`          | string    | not null                       |
