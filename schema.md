@@ -29,22 +29,44 @@
 + `creator_id` references `users`
 + index on `creator_id`  <!-- updated this! (changed from author to creator id) -->
 
-  
-## `tasks`
+
+## `sections`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `project_id`      | integer   | not null, indexed, foreign key |
-| `assignee_id`     | integer   | not null, indexed, foreign key |
-| `title`           | string    | not null                       |
-| `due_date`        | string    | not null                       |  <!-- Question: should I choose a different data type? datetime? -->
+| `project_id`      | integer   |           indexed, foreign key |
+| `assignee_id`     | integer   |           indexed, foreign key |
+| `name`            | string    | not null                       |
+| `due_date`        | datetime  |                                |
+| `completed`       | boolean   |                                |
+| `completed_at`    | datetime  |                                |  
 | `description`     | text      |                                |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `assignee_id` references `users`  
 + `project_id` references `projects`
-+ index on `[:project_id, :assignee_id], unique: true`
++ index on `[:project_id, :assignee_id]`
+  
+## `tasks`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `project_id`      | integer   |           indexed, foreign key |
+| `section_id`      | integer   |           indexed, foreign key |
+| `assignee_id`     | integer   |           indexed, foreign key |
+| `name`            | string    | not null                       |
+| `due_date`        | datetime  |                                |
+| `completed`       | boolean   |                                |
+| `completed_at`    | datetime  |                                |  
+| `description`     | text      |                                |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `assignee_id` references `users`  
++ `project_id` references `projects`
++ `section_id` references `sections`
++ index on `[:project_id, :assignee_id, :section_id]`
 
 ## `teams`
 | column name       | data type | details                        |
